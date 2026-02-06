@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Taif520/Esignature-App.git/static/css/main.3aaf906b.css",
+    "main.js": "/Taif520/Esignature-App.git/static/js/main.b3dd3bab.js",
+    "index.html": "/Taif520/Esignature-App.git/index.html",
+    "main.3aaf906b.css.map": "/Taif520/Esignature-App.git/static/css/main.3aaf906b.css.map",
+    "main.b3dd3bab.js.map": "/Taif520/Esignature-App.git/static/js/main.b3dd3bab.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3aaf906b.css",
+    "static/js/main.b3dd3bab.js"
+  ]
+}
